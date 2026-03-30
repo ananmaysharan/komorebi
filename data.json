@@ -1,0 +1,14 @@
+{
+"mode": "AS7341",
+"temp": -1,
+"humidity": 1.4,
+"lightState": "DAY",
+"clear": 4962,
+"blue": 617,
+"green": 1273,
+"gpsFix": false,
+"gpsTime": "$G:PR:MC",
+"gpsSats": "00",
+"gpsLat": "Searching",
+"gpsLon": ""
+}
